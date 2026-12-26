@@ -24,17 +24,17 @@
     "verify": "npm run build:data && npm test && npm run lint && npm run format:check && npm run typecheck && npm run build"
   },
   "dependencies": {
-    "astro": "^7.4.7",
+    "astro": "^7.5.3",
     "csv-parse": "^7.0.3",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "oxlint": "^1.91.0",
-    "playwright-core": "^1.65.0",
-    "prettier": "^3.9.10",
+    "@types/node": "^24.19.5",
+    "oxlint": "^1.99.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   }
 }
